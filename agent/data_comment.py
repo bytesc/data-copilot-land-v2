@@ -43,5 +43,6 @@ Remind:
 
 def get_llm_data_comment(extracted_text, table_name):
     sql = get_llm_data_comment_func(extracted_text, table_name)
+    print(sql)
     execute_sql_2(engine, sql)
     return True
