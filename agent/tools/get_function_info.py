@@ -1,4 +1,5 @@
 from .copilot.utils.call_llm_test import call_llm
+from .custom_tools_def import get_minimap
 from .tools_def import draw_graph, query_database, explain_data, exe_sql, draw_compare_graph, load_data
 
 FUNCTION_DICT = {
@@ -7,7 +8,8 @@ FUNCTION_DICT = {
     "draw_compare_graph": draw_compare_graph,
     # "explain_data": explain_data,
     "exe_sql": exe_sql,
-    "load_data": load_data
+    "load_data": load_data,
+    "get_minimap": get_minimap
 }
 
 FUNCTION_IMPORT = {
@@ -17,6 +19,7 @@ FUNCTION_IMPORT = {
     draw_compare_graph: "from agent.tools.tools_def import draw_compare_graph",
     exe_sql: "from agent.tools.tools_def import exe_sql",
     load_data: "from agent.tools.tools_def import load_data",
+    get_minimap: "from agent.tools.custom_tools_def import get_minimap",
 }
 
 ASSIST_FUNCTION_DICT = {
