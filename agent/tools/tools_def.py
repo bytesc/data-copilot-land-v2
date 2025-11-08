@@ -189,11 +189,11 @@ def explain_data(question: str, data: pd.DataFrame, col_explanation: str = None)
 def exe_sql(sql: str) -> pd.DataFrame:
     """
     exe_sql(sql: str) -> pd.DataFrame:
-    Execute the sql query string.
+    Execute the sql query string (MySQL Dialect).
     Returns the query results in pandas DataFrame.
 
     Args:
-    - sql (str): query string.
+    - sql (str): query string (Please use MySQL Dialect).
 
     Returns:
     - pd.DataFrame: A DataFrame containing the results of the database query.
