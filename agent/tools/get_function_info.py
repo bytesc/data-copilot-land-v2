@@ -1,5 +1,5 @@
 from .copilot.utils.call_llm_test import call_llm
-from .custom_tools_def import get_minimap
+from .custom_tools_def import get_minimap, house_price_prediction_model, predict_hdb_price
 from .tools_def import draw_graph, query_database, explain_data, exe_sql, draw_compare_graph, load_data
 
 FUNCTION_DICT = {
@@ -9,7 +9,9 @@ FUNCTION_DICT = {
     # "explain_data": explain_data,
     "exe_sql": exe_sql,
     "load_data": load_data,
-    "get_minimap": get_minimap
+    "get_minimap": get_minimap,
+    "house_price_prediction_model": house_price_prediction_model,
+    # "predict_hdb_price": predict_hdb_price,
 }
 
 FUNCTION_IMPORT = {
@@ -20,6 +22,8 @@ FUNCTION_IMPORT = {
     exe_sql: "from agent.tools.tools_def import exe_sql",
     load_data: "from agent.tools.tools_def import load_data",
     get_minimap: "from agent.tools.custom_tools_def import get_minimap",
+    house_price_prediction_model: "from agent.tools.custom_tools_def import house_price_prediction_model",
+    predict_hdb_price: "from agent.tools.custom_tools_def import predict_hdb_price",
 }
 
 ASSIST_FUNCTION_DICT = {
