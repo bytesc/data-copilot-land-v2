@@ -208,6 +208,8 @@ def exe_sql(sql: str) -> pd.DataFrame:
         # 1        002      English     95.50
         # 2        005     Chemistry     92.00
         # ... and so on
+
+        ans_df = exe_sql('SELECT * FROM your_table WHERE DATE_FORMAT(date_column, '%Y-%m') BETWEEN '2000-01' AND '2099-12';')
         ```
     """
     ans = execute_select(engine, sql)

@@ -153,4 +153,7 @@ predict the price of 560235 in 2026
 
 postcode 120301, find 3 nearest bus stop, mark them on map
 mark the route to the nearest one
+
+比较 JURONG WEST 和 CLEMENTI 两个planarea，2010年之后各价格区间房子数量分布情况，画柱状图
+
 ```

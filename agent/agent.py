@@ -93,7 +93,7 @@ Here is the functions you can import and use:
         df = exe_sql(\"\"\"
             SELECT s.student_id, s.name, g.course, g.score FROM stu_info s
             JOIN stu_grade g ON s.student_id = g.student_id
-            WHERE s.class = 'A01'
+            WHERE s.class = 'A01' AND g.date > '2000-01-01'
         \"\"\")   
         yield df # the result of each step and function call
         # None or empty DataFrame return handling for each function call.

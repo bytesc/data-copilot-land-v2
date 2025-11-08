@@ -55,10 +55,9 @@ from .prediction.Model_Deploy3 import predict_house_price
 
 def house_price_prediction_model(from_date: str, to_date: str, storey_range="", planarea="",
                                  flat_type="", flat_model="", street_name="",
-                                 floor_area_sqm=84, lease_commence_date="",
-                                 remaining_lease="") -> tuple[pd.DataFrame, str]:
+                                 floor_area_sqm=84, lease_commence_date="") -> tuple[pd.DataFrame, str]:
     """
-    def house_price_prediction_model(from_date: str, to_date: str, storey_range="", planarea="",flat_type="", flat_model="", street_name="", floor_area_sqm=84, lease_commence_date="", remaining_lease="") ->  tuple[pd.DataFrame, str]:
+    def house_price_prediction_model(from_date: str, to_date: str, storey_range="", planarea="",flat_type="", flat_model="", street_name="", floor_area_sqm=84, lease_commence_date="") ->  tuple[pd.DataFrame, str]:
     Predict HDB flat prices for a date range using a pretrained AI model based on various property features. The function is used to predict a specific hbd, it only works well if most of the parameters are provided!!!
     Returns a DataFrame with predicted prices for each month in the range, sorted by date and an image path of graph.
 
@@ -72,7 +71,6 @@ def house_price_prediction_model(from_date: str, to_date: str, storey_range="", 
     - street_name (str): Fine-grained location information. Default is empty string.
     - floor_area_sqm (float): Floor area in square meters. Default is 84.
     - lease_commence_date (str): Year lease commenced (e.g., "1985"). Default is empty string.
-    - remaining_lease (str): Remaining lease duration (e.g., "59 years 11 months"). Default is empty string.
 
     Returns:
     - pd.DataFrame: A DataFrame with columns 'month' and 'predicted_price', sorted by month.
@@ -90,9 +88,8 @@ def house_price_prediction_model(from_date: str, to_date: str, storey_range="", 
         street_name="ANG MO KIO AVE 10",
         floor_area_sqm=84,
         lease_commence_date="1985",
-        remaining_lease="59 years 11 months"
     )
-    # at least 6 of the 10 parameters must be filled !!!
+    # at least 6 of the all parameters must be filled !!!
     yield price_df
     # Output:
     #     month  predicted_price
@@ -117,7 +114,6 @@ def house_price_prediction_model(from_date: str, to_date: str, storey_range="", 
             "street_name": street_name,
             "floor_area_sqm": floor_area_sqm,
             "lease_commence_date": lease_commence_date,
-            "remaining_lease": remaining_lease
         }
         pred, features_used, processed = predict_house_price(sample_input)
         predictions.append({
