@@ -92,6 +92,7 @@ def house_price_prediction_model(from_date: str, to_date: str, storey_range="", 
         lease_commence_date="1985",
         remaining_lease="59 years 11 months"
     )
+    # at least 6 of the 10 parameters must be filled !!!
     yield price_df
     # Output:
     #     month  predicted_price
@@ -101,8 +102,6 @@ def house_price_prediction_model(from_date: str, to_date: str, storey_range="", 
     #   ...     ...
     yield img_path
 
-    data_description = explain_data(original_question + "please describe the given result of the data prediction", price_df)
-    yield data_description
     ```
     """
     # Generate monthly date range
@@ -200,8 +199,6 @@ yield price_df
     #   ...     ...
 yield img_path
 
-data_description = explain_data(original_question + "please describe the given result of the data prediction", price_df)
-yield data_description
 ```
     """
     predict_df = llm_predict_hdb_func(engine=engine, llm=llm, from_date=from_date, to_date=to_date,

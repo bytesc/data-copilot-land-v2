@@ -145,3 +145,12 @@ MIT 开源许可证：
 上述版权声明和本许可声明应包含在所有副本或实质性部分中。
 
 本软件按“原样”提供，不作任何明示或暗示的保证，包括但不限于适销性、特定用途适用性和非侵权性。在任何情况下，作者或版权持有人均不对因使用本软件而产生的任何索赔、损害或其他责任负责，无论是在合同、侵权或其他方面。
+
+# examples
+
+```txt
+predict the price of 560235 in 2026
+
+postcode 120301, find 3 nearest bus stop, mark them on map
+mark the route to the nearest one
+```
